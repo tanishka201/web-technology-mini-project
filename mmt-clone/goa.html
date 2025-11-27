@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Goa Chill & Thrill | Package Details</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .hero-image { height: 220px; border-radius: 14px; background: url('https://images.unsplash.com/photo-1603484477859-abe6a73f9366?q=80&w=1600&auto=format&fit=crop') center/cover; border: 1px solid #e5e7eb; }
+    .detail { display:grid; gap: 16px; grid-template-columns: 2fr 1fr; padding: 18px 0 40px; }
+    .panel { background:#fff; border:1px solid #e5e7eb; border-radius:14px; padding:16px; box-shadow:0 8px 28px rgba(16,24,40,.04); }
+    .h { margin:0 0 6px; }
+    .muted { color:#6b7280; }
+    .list { margin: 10px 0 0; padding-left: 18px; }
+    .price-big { font-size: 26px; font-weight: 800; }
+    .thumb { height: 120px; border-radius: 10px; background: url('https://images.unsplash.com/photo-1603484477859-abe6a73f9366?q=80&w=800&auto=format&fit=crop') center/cover; }
+    @media (max-width: 920px){ .detail { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-wrap">
+      <div class="brand">
+        <div class="logo">MMT</div>
+        <div class="brand-text">
+          <div class="brand-title">TripWithUs</div>
+          <div class="brand-sub">Holidays</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="holidays.html" class="nav-link">Holidays</a>
+        <a href="flights.html" class="nav-link">Flights</a>
+        <a href="hotels.html" class="nav-link">Hotels</a>
+        <a href="trains.html" class="nav-link">Trains</a>
+        <a href="buses.html" class="nav-link">Buses</a>
+      </nav>
+      <div class="header-cta">
+        <a class="btn btn-light" href="login.html">Login / Signup</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="breadcrumbs">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="crumbs">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="holidays.html">Holidays</a></li>
+          <li><a href="index.html">Leisure Packages</a></li>
+          <li aria-current="page"><a href="goa.html">Goa Chill & Thrill</a></li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container" style="padding: 18px 0 0;">
+    <div class="hero-image"></div>
+    <section class="detail">
+      <article class="panel">
+        <h1 class="h">Goa Chill & Thrill</h1>
+        <p class="muted">3N/4D • Beach resort • Breakfast • Transfers</p>
+        <h3 class="h">Itinerary highlights</h3>
+        <ul class="list">
+          <li>North Goa: Baga, Calangute, Fort Aguada</li>
+          <li>South Goa: Colva, Palolem, Basilica of Bom Jesus</li>
+          <li>Optional water sports and sunset cruise</li>
+        </ul>
+        <h3 class="h" style="margin-top:12px;">Inclusions</h3>
+        <ul class="list">
+          <li>3 nights accommodation with breakfast</li>
+          <li>Airport/railway transfers</li>
+          <li>Day tour to North or South Goa</li>
+        </ul>
+      </article>
+      <aside class="panel">
+        <div class="thumb"></div>
+        <div style="margin-top:12px;">
+          <div class="muted">Starting from</div>
+          <div class="price-big">₹18,999</div>
+        </div>
+        <div style="display:flex; gap:8px; margin-top:12px;">
+          <a class="btn btn-primary" href="login.html">Book Now</a>
+          <a class="btn btn-outline" href="index.html">Back to packages</a>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo footer-logo">MMT</div>
+        <p class="foot-note">This is a static UI clone for learning/demo. No affiliation.</p>
+      </div>
+      <div>
+        <h5>Popular Destinations</h5>
+        <ul>
+          <li><a href="#">Bali</a></li>
+          <li><a href="#">Dubai</a></li>
+          <li><a href="#">Goa</a></li>
+          <li><a href="#">Kashmir</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">© 2025 Demo UI. For educational use only.</div>
+  </footer>
+</body>
+</html>
